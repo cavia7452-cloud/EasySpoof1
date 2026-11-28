@@ -10,7 +10,7 @@ jobs:
       - name: Android SDK pieces
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-34" "build-tools;34.0.0" >/dev/null
       - name: Build
-        run: ./zygisk/build.sh
+        run: bash zygisk/build.sh
         env:
           ANDROID_SDK_ROOT: ${{ env.ANDROID_HOME }}
       - uses: actions/upload-artifact@v4
