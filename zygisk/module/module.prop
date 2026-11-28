@@ -1,0 +1,6 @@
+id=easyspoof_zygisk
+name=EasySpoof (Zygisk)
+version=v2.2.0
+versionCode=220
+author=TOMMASO26175
+description=Standalone Zygisk device spoofer. Native system-property hooks + Build.* fields + LSPlant Java hooks for telephony (IMEI/IMSI/ICCID/MEID/phone), ANDROID_ID, MediaDrm device id, WebView UA, and Play Services GAID/App Set ID. Per target app, no LSPosed required. Configure via targets.txt and profile.conf.
